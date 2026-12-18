@@ -11,6 +11,26 @@ This repository contains implementations of Bayesian kernelized (Gaussian proces
 | **BKTR** · Bayesian Kernelized Tensor Regression | How does the association between a covariate and the response vary across locations and times? | [Montréal BIXI example](BKTR/README.md) · [Python package](https://pypi.org/project/pyBKTR/) · [R package](https://cran.r-project.org/package=BKTR) |
 | **BCKL** · Bayesian Complementary Kernelized Learning | How do long-range structure and local residual variation contribute to a spatiotemporal signal? | [Paper](#bckl-bayesian-complementary-kernelized-learning) |
 
+Graphical models:
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <img src="./image/graphical_model_BKMF.png" width="100%">
+    </td>
+    <td align="center" width="28%">
+      <img src="./image/graphical_model_BKTR.png" width="100%">
+    </td>
+    <td align="center" width="51%">
+      <img src="./image/graphical_model_BCKL.png" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><em>BKMF</em></td>
+    <td align="center"><em>BKTR</em></td>
+    <td align="center"><em>BCKL</em></td>
+  </tr>
+</table>
+
 ## [BKMF/BKTF: Bayesian Kernelized Matrix/Tensor Factorization](./BKTF)
 [Paper](https://doi.org/10.1109/TITS.2022.3161792) · [Code](BKTF/BKMF.py)
 <p align="center">
@@ -63,7 +83,7 @@ As a regression technique in spatial statistics, the spatiotemporally varying co
 ```
 
 ## [BCKL: Bayesian Complementary Kernelized Learning](./BCKL)
-[arXiv](https://arxiv.org/abs/2208.09978) · [Preprint](BCKL/2208.09978v2.pdf)
+[arXiv](https://arxiv.org/abs/2208.09978) · [Preprint](https://mengyinglei.github.io/papers/BCKL.pdf)
 
 <details>
 <summary>Abstract</summary>

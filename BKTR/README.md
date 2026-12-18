@@ -17,4 +17,4 @@ The R implementation and its BIXI example are available on CRAN. [R package and 
 
 ## Citation
 
-Mengying Lei, Aurélie Labbe, and Lijun Sun (2025). *Scalable Spatiotemporally Varying Coefficient Modeling with Bayesian Kernelized Tensor Regression*. Bayesian Analysis, 20(3), 919–947. [Journal article](https://doi.org/10.1214/24-BA1428) · [Local PDF of the advance publication](2109.00046v4.pdf) · [BibTeX](../README.md#bktr-bayesian-kernelized-tensor-regression).
+Mengying Lei, Aurélie Labbe, and Lijun Sun (2025). *Scalable Spatiotemporally Varying Coefficient Modeling with Bayesian Kernelized Tensor Regression*. Bayesian Analysis, 20(3), 919–947. [Journal article](https://doi.org/10.1214/24-BA1428) · [Local PDF of the advance publication](https://mengyinglei.github.io/papers/BKTR.pdf) · [BibTeX](../README.md#bktr-bayesian-kernelized-tensor-regression).
