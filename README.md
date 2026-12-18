@@ -11,7 +11,9 @@ This repository contains implementations of Bayesian kernelized (Gaussian proces
 | **BKTR** · Bayesian Kernelized Tensor Regression | How does the association between a covariate and the response vary across locations and times? | [Montréal BIXI example](BKTR/README.md) · [Python package](https://pypi.org/project/pyBKTR/) · [R package](https://cran.r-project.org/package=BKTR) |
 | **BCKL** · Bayesian Complementary Kernelized Learning | How do long-range structure and local residual variation contribute to a spatiotemporal signal? | [Paper](#bckl-bayesian-complementary-kernelized-learning) |
 
-Graphical models:
+<details open>
+<summary>Graphical models</summary>
+
 <table>
   <tr>
     <td align="center" width="25%">
@@ -30,6 +32,20 @@ Graphical models:
     <td align="center"><em>BCKL</em></td>
   </tr>
 </table>
+
+</details>
+
+## Quick start
+
+From the repository root, run BKMF on the bundled Seattle speeds with Python, NumPy, and SciPy.
+
+```bash
+python -m pip install -r requirements.txt
+python BKTF/BKMF.py --quick
+```
+
+The quick example uses 12 sensors and 48 hours. It prints the training and held-out counts, then the MAE and RMSE of the posterior mean on the held-out speeds. For spatial kriging, use `python BKTF/BKMF.py --quick --holdout sensor` to withhold entire sensors. [Data dictionary](data/README.md)
+
 
 ## [BKMF/BKTF: Bayesian Kernelized Matrix/Tensor Factorization](./BKTF)
 [Paper](https://doi.org/10.1109/TITS.2022.3161792) · [Code](BKTF/BKMF.py)
